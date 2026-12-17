@@ -9,7 +9,7 @@ Built as a central hub to represent my professional identity, this portfolio hig
 
 ## 🖥️ Live Demo
 
-🌍 Visit: [[purnimakishore.lovable.app](https://purnimakishore.lovable.app](https://purnima-portfolio-np79qzhjtrx2umr9upt3fq.streamlit.app/)
+🌍 Visit: https://purnima-portfolio-np79qzhjtrx2umr9upt3fq.streamlit.app/
 
 ---
 
